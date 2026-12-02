@@ -1,0 +1,206 @@
+.tp-category .categroy_blog_info {
+    padding: 20px 20px 10px;
+}
+
+.tp-dev-carousel .category_blog_detls h4,
+.dev_search_result_bx .tp-category .category_blog_detls h4 {
+    padding-bottom: 16px;
+    font-weight: bold;
+}
+
+.project-cost {
+    margin-bottom: 16px;
+}
+
+.project-cost .euro_icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 5px;
+}
+
+.project-cost .euro_icon>img {
+    opacity: 1;
+}
+
+.project-cost span {
+    font-family: 'montserratultra_light';
+    font-style: normal;
+    font-size: 16px;
+    line-height: 16px;
+    color: #212F57;
+}
+
+.project-cost span strong {
+    font-family: 'Sentinel';
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 16px;
+}
+
+.tp-category .list-chart-rating {
+    gap: 0 27px;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.tp-category .list-chart-rating .fa {
+    color: #BD944E;
+}
+
+.tp-category .dev_list_chart {
+    padding-top: 0;
+    width: calc(100% - 70px)
+}
+
+.tp-category .project-start span {
+    font-family: 'montserratultra_light';
+    font-style: normal;
+    font-size: 18px;
+    line-height: 100%;
+    color: #212F57;
+}
+
+.tp-category .dev_list_chart .bath_basin_icon {
+    background-size: 15px auto;
+    padding-left: 21px;
+}
+
+.tp-category .dev_list_chart .dev_car_icon {
+    background-size: 13px auto;
+    padding-left: 20px;
+}
+
+.tp-category .dev_list_chart .dev_private_icon {
+    background-image: url(assets/images/project-private.svg);
+    background-size: 15px auto;
+    padding-left: 21px;
+}
+
+.tp-category .trend_topic_date {
+    justify-content: space-between;
+}
+
+.tp-category .book_now_wrap .book_btn {
+    border: 1px solid #BD944E;
+    color: #BD944E;
+    padding: 10px 39px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 6px;
+    background: #fff;
+    transition: all .3s ease;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.tp-category .book_now_wrap .book_btn:hover {
+    background-color: #BD944E;
+    color: #FFFFFF;
+}
+
+.tp-dev-search .category_blog_imge img {
+    max-height: 195px;
+    min-height: 195px;
+}
+
+.tp-dev-carousel .category_blog_imge {
+    width: 100%;
+    padding-bottom: 0;
+    /* max-height: 195px; */
+}
+
+.tp-dev-carousel .category_blog_imge img {
+    max-height: 195px;
+    height: 100%;
+}
+
+@media only screen and (max-width: 991px) {
+    .tp-dev-carousel .category_blog_imge img,
+    .tp-dev-search .category_blog_imge img {
+        max-height: 250px;
+    }
+}
+
+.tp-dev-carousel .category_blog_imge .calegroy_label {
+    position: absolute;
+    bottom: 24px;
+    right: 0;
+    top: unset;
+    left: unset;
+    width: auto;
+    height: auto;
+    padding: 16px 20px;
+    border-radius: 8px 0 0 8px;
+    -webkit-border-radius: 8px 0 0 8px;
+    -moz-border-radius: 8px 0 0 8px;
+    -ms-border-radius: 8px 0 0 8px;
+    -o-border-radius: 8px 0 0 8px;
+}
+
+.tp-dev-carousel .category_info_wrap {
+    width: 100%;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+
+@media only screen and (min-width: 992px) {
+    .tp-dev-carousel .tp_related_blog_article {
+        width: 33.33%;
+    }
+    .tp-dev-sidebar-btn .show_filter_btn,
+    .tp-dev-sidebar-btn .hide_filter_btn {
+        font-family: 'Montserrat';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 16px;
+        color: #102A66;
+        display: block;
+        text-decoration: underline;
+    }
+    .tp-dev-sidebar-btn .show_filter_btn:not(.show_filter_icon) {
+        margin-bottom: 16px;
+    }
+}
+
+.tp-dev-carousel .trend_topic_date {
+    padding: 18px 24px;
+}
+
+.tp-dev-carousel .category_blog_imge>img {
+    border-radius: 5px 5px 0 0;
+    -webkit-border-radius: 5px 5px 0 0;
+    -moz-border-radius: 5px 5px 0 0;
+    -ms-border-radius: 5px 5px 0 0;
+    -o-border-radius: 5px 5px 0 0;
+}
+
+.tp-dev-sidebar-btn .show_filter_btn .fa,
+.tp-dev-sidebar-btn .hide_filter_btn .fa {
+    font-weight: bold;
+}
+
+.tp-dev-over-area .books_check_radio_box .custom-radio+label strong {
+    min-width: 14px;
+}
+
+@media only screen and (min-width: 992px) {
+    .tp-developemnt-banner .banner_wrap {
+        padding-top: 40px;
+        padding-bottom: 56px;
+    }
+    .tp-dev-sidebar-btn .hide_filter_btn {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .tp-developemnt-banner .banner_wrap {
+        min-height: auto;
+    }
+}

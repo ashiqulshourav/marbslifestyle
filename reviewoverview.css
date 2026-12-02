@@ -1,0 +1,396 @@
+
+.new_review_banner .breadcrumbs_bg span {
+	text-shadow: 1px 2px 2px rgba(13, 19, 30, 0.7);
+	color: #fff;
+}
+.new_review_banner .breadcrumbs_bg a {
+	color: #fff;
+	text-shadow: 1px 2px 2px rgba(13, 19, 30, 0.7);
+}
+.new_review_banner .banner_title_info h2 {
+	margin-top: 0px;
+	text-shadow: 1px 2px 2px rgba(13, 19, 30, 0.7);
+	padding-bottom: 14px;
+}
+.new_review_banner .banner_title_info p {
+	line-height:143% ;
+	color: #FFFFFF;
+	text-shadow: 1px 2px 2px rgba(13, 19, 30, 0.7);
+}
+
+.new_review_banner .banner_title_info {
+    max-width: 670px;
+}
+.new_review_banner .banner_wrap {
+	padding-bottom: 30px;
+}
+.new_review_banner {
+	position: relative;
+}
+.new_review_banner::after {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(0deg, rgba(16, 42, 102, 0.16), rgba(16, 42, 102, 0.16));
+	left: 0px;
+	right: 0px;
+	top: 0px;
+}
+.new_review_banner .banner_wrap {
+	z-index: 1;
+}
+.new_review_tren_topic.trend_topic_area,
+.new_review_tren_topic.trend_topic_area::after, 
+.new_review_tren_topic.trend_topic_area::before {
+    background: #F4F9F9;;
+}
+.new_review_tren_topic .blog_common_style h3 {
+	padding-bottom: 12px;
+	color: #102A66;
+}
+
+.ro_trend_item_control .trend_topic_icon {
+	border: 0.5px solid #AEBEC3;
+}
+.ro_trend_item_control .trend_topic_info {
+	position: relative;
+}
+.ro_trend_item_control .heart_shiel_box_wrap .heart_outline_box {
+	width: 26px;
+	margin-right: 0px;
+}
+.ro_trend_item_control .heart_shiel_box_wrap {
+	right: 24px;
+	top: 6px;
+}
+.ro_trend_item_control .trend_topic_info h4 {
+	padding-right: 42px;
+}
+.ro_trend_item_control .review_location_rating_box .rating_box {
+	margin-left:0px;
+	border: none;
+	padding: 0px;
+	height: auto;
+	padding-top: 3px;
+	padding-bottom: 8px;
+}
+.ro_trend_item_control .euro_icon {
+	width: 16px;
+}
+.ro_trend_item_control .rating_euro li {
+    padding-right: 2px;
+}
+.ro_trend_item_control .tooltip_box {
+	padding-left: 2px
+}
+.ro_trend_item_control .tooltip_box .content {
+    position: absolute;
+    width: 214px
+}
+.ro_trend_item_control .trend_topic_info_wrap {
+	background: #FFFFFF;
+	box-shadow: 0px 2px 10px rgba(131, 131, 131, 0.15);
+	border: none;
+}
+
+.ro_trend_item_control .trend_topic_date::after {
+	content: none;
+}
+.ro_trend_item_control .trend_topic_item_row > a:hover .trend_topic_date {
+     padding-left: 24px;
+     border-top: 1px solid #dbe4e7;
+}
+
+.ro_trend_item_control .trend_topic_date .read_more_btn {
+	font-size: 14px;
+	line-height: 16px;
+	color: #102A66;
+	padding-right: 12px;
+	background: url(assets/images/ro_left_arrow.svg)no-repeat right center;
+}
+.ro_trend_item_control .trend_topic_date .read_more_btn::after {
+    background-color: #102A66;
+    bottom: 0;
+}
+.ro_trend_item_control .trend_topic_date span {
+	font-size: 14px;
+	line-height: 16px;
+	text-transform: initial;
+	color: #AEBEC3;
+}
+.ro_trend_item_control .trend_topic_date {
+    padding: 16px 24px;
+}
+.ro_trend_item_control .reov_topic_slider {
+	padding-bottom: 20px;
+}
+.new_review_tren_topic .trend_topic_wrap  {
+	padding-bottom: 41px;
+}
+.ro_trend_item_control .review_location_rating_box .rating_box {
+	width: auto;
+}
+.re_over_new_letter {
+	padding: 0px;
+	padding-right: 20px;
+}
+.re_over_new_letter .news_letter_wrap {
+    max-width: 930px;
+}
+.reov_detail_box .select_filter_btn .filter_btn {
+	font-size: 18px;
+   line-height: 22px;
+}
+.reov_detail_filer_box .select_filter_btn .filter_btn,
+.reov_detail_filer_box .search_col  {
+	height: 62px;
+}
+.reov_detail_filer_box .b_search_col1,
+.reov_detail_filer_box .b_search_col2,
+.reov_detail_filer_box .b_search_col3,
+.reov_detail_filer_box .b_search_col4 {
+    width: 25%;
+}
+.reov_detail_filer_box .b_search_col4 .filter_checkbox_area {
+	width: 101%;
+}
+.reov_detail_filer_box .select_filter_btn .filter_btn::after {
+	top: 16px;
+}
+.reov_detail_filer_box .filter_checkbox_area {
+    width: 100.5%;
+}
+.reov_detail_filer_box .filter_checkbox_area.popup_1 {
+	width: 101%;
+}
+.review_over_about_club {
+	background: #F4F9F9;
+}
+.review_over_about_club .blog_common_style h3 {
+	padding-bottom: 0px;
+}
+.review_over_about_club .find_us_info p:last-child {
+	padding-bottom: 0px;
+}
+
+.new_rewove_clubs_warp .blog_common_style h3 {
+	color: #102A66;
+	padding-bottom: 10px;
+}
+.ro_trend_item_control .trend_topic_item_column > a:hover .trend_topic_date {
+    padding-left: 24px;
+    border-top: 1px solid #dbe4e7;
+}
+.new_rewove_clubs_warp  .trend_topic_item_column {
+	padding-bottom: 48px;
+}
+.new_rewove_clubs_warp .read_more_btn {
+	line-height: 17px;
+}
+.new_rewove_clubs_warp .read_more_btn::before {
+	font-size: 14px;
+	top: -1px;
+}
+.new_rewove_clubs_warp .marbella_clubs_box {
+	margin-bottom: -23px
+}
+
+.ro_trend_item_control .hover_heart {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    margin: auto;
+}
+.ro_trend_item_control .heart_outline_box:hover .normal_heart {
+    opacity: 0;
+    visibility: hidden;
+}
+.ro_trend_item_control .heart_outline_box:hover .hover_heart {
+	opacity: 1;
+	visibility: visible;
+}
+
+.reov_detail_filer_box .all_location_title h4 {
+	font-family: 'montserratultra_light';
+} 
+@media screen and (max-width: 1440px) {
+	.reov_detail_filer_box .b_search_col4 .filter_checkbox_area {
+	    width: 100.5%;
+	}
+	.reov_detail_filer_box .filter_checkbox_area {
+	    width: 101%;
+	}
+}
+@media screen and (max-width: 1366px) {
+	.reov_detail_filer_box {
+		padding-right: 20px;
+	}
+}
+@media screen and (max-width: 1280px) {
+	.ro_trend_item_control .tooltip_box .content {
+		width: 160px;
+	}
+	.ro_trend_item_control .tooltip_box .content::after {
+		right: -52px;
+	}
+}
+@media screen and (max-width: 991px) {
+	.new_review_banner .back_btn_wrap {
+		left:inherit;
+		right: 50px
+	}
+	.banner_area.inner_page_banner.new_review_banner {
+		background-position: center center;
+		background-size: cover;
+	}
+	.new_review_banner .breadcrumbs_wrap  {
+		padding-bottom: 20px;
+	}
+	.new_review_banner .banner_pare {
+	     max-width: 100%; 
+	    padding-right: 0px; 
+	}
+	.new_review_banner .banner_title_info h2 {
+		padding-bottom: 22px;
+	}
+	.new_review_banner .banner_title_info p {
+		padding-bottom: 0px;
+	}
+	.new_review_banner .banner_wrap {
+		padding-bottom: 20px;
+	}
+	.ro_trend_item_control .rating_euro {
+     min-width: auto;
+     margin-right: 2px; 
+	}
+	.ro_trend_item_control .review_location_rating_box {
+		margin-left: 0px;
+	}
+	.new_review_banner.blog_overview_banner_area {
+		border-bottom: 0px
+	}
+
+	.ro_trend_item_control .trend_topic_icon {
+		left: 24px;
+	}
+	.ro_trend_item_control .trend_topic_item_row  {
+		padding-top: 21px;
+	}
+	.ro_trend_item_control .trend_topic_info {
+	    padding: 19px 24px 8px 24px;
+	}
+	.ro_trend_item_control span {
+	    font-size: 12px;
+	    line-height: 13px;
+	}
+
+	.ro_trend_item_control .heart_shiel_box_wrap {
+	    right: 24px;
+	    top: 21px;
+	}
+	.ro_trend_item_control .trend_topic_info h4 {
+	    font-size: 17px;
+	    line-height: 23px;
+	}
+	.ro_trend_item_control span {
+		padding-bottom: 0px;
+	}
+	 .ro_trend_item_control .review_location_rating_box .rating_box {
+	 	padding-bottom: 8px;
+	 }
+	.ro_trend_item_control .trend_topic_info p {
+	    font-size: 13px;
+	    line-height: 23px;
+	    color: #223557;
+	    padding-bottom: 0px;
+	}
+	.ro_trend_item_control .trend_topic_date {
+		justify-content: space-between;
+	}
+	.ro_trend_item_control .reov_topic_slider {
+	    padding-bottom: 36px;
+	}
+
+	.re_over_new_letter {
+		padding-right: 0px;
+	}
+
+	.reov_detail_filer_box .select_filter_btn .filter_btn,
+	.reov_detail_filer_box .search_col {
+	    height: 50px;
+	}
+	.reov_detail_filer_box .compare_search_btn .b-search-wrap .form-control {
+		font-size: 18px !important;
+		line-height: 22px;
+		color: #102A66;
+		height: 50px;
+		padding-left: 20px;
+		background: url(assets/images/search_iocn2.svg);
+		background-repeat: no-repeat;
+		background-position: right 20px center;
+		background-size: 19px auto;
+	}
+	.review_over_about_club {
+	    padding: 0px 20px;
+	}
+	.review_over_about_club .all_about_club_wrap {
+		padding: 40px 0px;
+	}
+	.review_over_about_club .left_column {
+		padding-bottom: 30px;
+	}
+	.reov_detail_filer_box .compare_search_btn .b-search-wrap {
+		border: 1px solid #E2E8E9;
+	}
+	.reov_detail_filer_box .compare_search_btn .b-search-col1 {
+	    border-right: 1px solid #E2E8E9;
+	}
+	.marbella_clubs_wrap {
+		padding-top: 28px;
+	}
+	.ro_trend_item_control .trend_topic_icon {
+	   display: flex;
+	} 
+	.new_rewove_clubs_warp .blog_common_style h3 {
+	    color: #102A66;
+	    padding-bottom: 26px;
+	}
+	.new_rewove_clubs_warp .view_blog.read_more_btn_wrap {
+	    padding-bottom: 13px;
+	} 
+	.new_rewove_clubs_warp .read_more_btn {
+	    font-size: 14px;
+        line-height: 17px;
+	}
+	.new_rewove_clubs_warp .read_more_btn_wrap.view_blog .read_more_btn::before {
+	    top: -1px;
+	}
+	.ro_trend_item_control .tooltip_box .content::after {
+	    right: 0px;
+	}
+	.ro_trend_item_control .tooltip_box .content {
+	    width: 214px;
+	}
+	.reov_detail_filer_box {
+	     padding-right: 0px;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.new_rewove_clubs_warp .trend_topic_item_column {
+		width: 100%;
+	}
+	.new_rewove_clubs_warp .trend_topic_item_column {
+	    padding-bottom: 83px;
+	}
+	.new_rewove_clubs_warp .marbella_clubs_box {
+	    margin-bottom: -64px;
+	}
+}
